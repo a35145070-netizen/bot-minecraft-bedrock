@@ -1,0 +1,15 @@
+{
+  "name": "bedrock-afk-bot",
+  "version": "1.0.0",
+  "description": "Minecraft Bedrock AFK Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.45.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
